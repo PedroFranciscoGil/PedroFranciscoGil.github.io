@@ -134,6 +134,25 @@
   ul{margin:0 0 1.2em;padding-left:1.1em}
   li{margin-bottom:0.35em}
 
+  .research-figure{margin:24px 0 8px}
+  .research-figure img{
+    width:100%;
+    max-width:500px;
+    height:auto;
+    display:block;
+    margin:0 auto;
+    border:1px solid var(--rule);
+  }
+  .research-figure figcaption{
+    max-width:500px;
+    margin:10px auto 0;
+    font-style:italic;
+    color:var(--muted);
+    font-size:0.9rem;
+    line-height:1.5;
+    text-align:center;
+  }
+
   /* publications: year in the gutter */
   .pubs{list-style:none;margin:0;padding:0}
   .pubs li{
@@ -249,6 +268,10 @@
 
       <h3>Current main topic</h3>
       <p>Designing a stellarator traditionally separates plasma shaping from coil design, which can produce high-performance plasmas that are difficult or impossible to realize with buildable magnets. My current work focuses on fast, differentiable simultaneous plasma and coil optimization, such as <a href="https://arxiv.org/abs/2611.29090">single-shot single-stage optimization</a> with GPU-accelerated coil solvers like <a href="https://arxiv.org/abs/2612.20118">XCoil</a> to find reactor-relevant configurations that satisfy hard engineering constraints in a single run.</p>
+      <figure class="research-figure">
+        <img src="qss-nfp3-loop.webp" alt="An nfp 3 stellarator optimized tokamak to QA to QI to QH to QA, with its coils" width="500">
+        <figcaption>An nfp 3 configuration optimized tokamak → QA → QI → QH → QA, each with filamentary coils (|B| from the coils on the boundary).</figcaption>
+      </figure>
 
       <h3>Other topics</h3>
       <p>Working on automation of stellarator coil design via an AI-driven <a href="https://arxiv.org/abs/2603.15240">framework</a> that selects optimization strategies to find the best performing fusion reactor candidates.</p>
